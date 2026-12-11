@@ -13,7 +13,7 @@ dependencies:
   module:
     - media_library
     - paragraphs
-    - text
+    - text_with_summary
 id: node.places_to_visit.default
 targetEntityType: node
 bundle: places_to_visit

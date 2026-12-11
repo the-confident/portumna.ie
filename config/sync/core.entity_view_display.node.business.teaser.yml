@@ -22,7 +22,7 @@ dependencies:
     - field.field.node.business.field_youtube
     - node.type.business
   module:
-    - text
+    - text_with_summary
     - user
 id: node.business.teaser
 targetEntityType: node

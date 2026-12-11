@@ -24,7 +24,7 @@ dependencies:
     - link
     - media_library
     - paragraphs
-    - text
+    - text_with_summary
 id: node.business.default
 targetEntityType: node
 bundle: business

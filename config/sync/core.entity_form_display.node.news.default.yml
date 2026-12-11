@@ -15,7 +15,7 @@ dependencies:
     - datetime
     - media_library
     - paragraphs
-    - text
+    - text_with_summary
 id: node.news.default
 targetEntityType: node
 bundle: news

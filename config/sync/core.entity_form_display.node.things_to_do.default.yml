@@ -13,7 +13,7 @@ dependencies:
   module:
     - media_library
     - paragraphs
-    - text
+    - text_with_summary
 id: node.things_to_do.default
 targetEntityType: node
 bundle: things_to_do

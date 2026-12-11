@@ -13,7 +13,7 @@ dependencies:
   module:
     - media_library
     - paragraphs
-    - text
+    - text_with_summary
 id: node.clubs_and_groups.default
 targetEntityType: node
 bundle: clubs_and_groups
