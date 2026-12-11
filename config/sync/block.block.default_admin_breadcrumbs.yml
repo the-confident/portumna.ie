@@ -1,15 +1,15 @@
-uuid: f5b537a1-d845-427c-a1ee-589bf2947dcb
+uuid: 7c61b052-14cf-4533-af7f-c551c466acb5
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - olivero
+    - default_admin
 _core:
-  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
-id: olivero_breadcrumbs
-theme: olivero
+  default_config_hash: wYrg3zFzlz7ALa_iUH20Ohj1O7HtwWMOtFHR66dR4J8
+id: default_admin_breadcrumbs
+theme: default_admin
 region: breadcrumb
 weight: 0
 provider: null

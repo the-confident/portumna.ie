@@ -57,9 +57,8 @@ module:
   paragraphs: 11
   standard: 1000
 theme:
-  olivero: 0
-  claro: 0
   stable9: 0
   portumna: 0
   portumna_base: 0
+  default_admin: 0
 profile: standard
